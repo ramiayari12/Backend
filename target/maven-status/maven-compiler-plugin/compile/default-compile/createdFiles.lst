@@ -1,0 +1,17 @@
+com\eps\employeemanagement\model\Employee.class
+com\eps\employeemanagement\service\ProjectService.class
+com\eps\employeemanagement\service\EmployeeProfileService.class
+com\eps\employeemanagement\repository\DepartmentRepository.class
+com\eps\employeemanagement\repository\EmployeeProfileRepository.class
+com\eps\employeemanagement\controller\ProjectController.class
+com\eps\employeemanagement\controller\EmployeeProfileController.class
+com\eps\employeemanagement\controller\DepartmentController.class
+com\eps\employeemanagement\service\DepartmentService.class
+com\eps\employeemanagement\controller\EmployeeController.class
+com\eps\employeemanagement\service\EmployeeService.class
+com\eps\employeemanagement\model\EmployeeProfile.class
+com\eps\employeemanagement\repository\EmployeeRepository.class
+com\eps\employeemanagement\model\Department.class
+com\eps\employeemanagement\model\Project.class
+com\eps\employeemanagement\repository\ProjectRepository.class
+com\eps\EmployeeManagementSystemApplication.class
